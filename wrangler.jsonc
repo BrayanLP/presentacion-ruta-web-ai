@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "presentacion-ai",
+  "compatibility_date": "2026-12-01",
+  // Sitio estático (Vite): sólo se sirven los archivos de dist
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}
